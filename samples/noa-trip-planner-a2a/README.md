@@ -37,5 +37,5 @@ publishes `ghcr.io/ioc-project/noa-trip-planner-a2a` for `linux/amd64` and
 `linux/arm64` after all CI checks pass, including the NOA tests and image smoke
 check. Pushes to `main` publish `latest` and `YYYY-MM-DD-<short-commit>` tags.
 Manual CI runs publish only `ci-<short-commit>`; pull requests build an AMD64
-image without publishing. Publishing uses `GITHUB_TOKEN` and does not require
-Vault secrets.
+image without publishing. NOA has no component release. Publishing uses
+`GITHUB_TOKEN` and does not require Vault secrets.
